@@ -306,7 +306,7 @@ fun SettingsScreen(
                 )
             }
 
-            item {
+            if (DarkMode.ownSwitch(context)) item {
                 SettingsSwitch(
                     title = stringResource(id = R.string.settings_dark),
                     checked = DarkMode.on,
