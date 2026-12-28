@@ -7,7 +7,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import com.mudita.mmd.components.text.TextMMD
-import com.mudita.mmd.components.top_app_bar.TopAppBarMMD
+import com.atharok.btremote.ui.theme.TopAppBarMMD
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
