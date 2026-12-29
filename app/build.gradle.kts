@@ -18,8 +18,8 @@ android {
         minSdk = 28
         targetSdk = 37
         // Built on BT Remote 1.13.0. versionCode = major * 1000000 + minor * 1000 + patch
-        versionCode = 2035
-        versionName = "0.2.35"
+        versionCode = 2036
+        versionName = "0.2.36"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
